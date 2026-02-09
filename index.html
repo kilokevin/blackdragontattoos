@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Black Dragon Tattoos | Heidelberg Gauteng</title>
+  <meta name="description" content="Black Dragon Tattoos in Heidelberg, Gauteng. Entry-level to expert tattoo work. Contact us on WhatsApp to book your session." />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f0f0f;
+      color: #eaeaea;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #000000, #1a1a1a);
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      color: #d32f2f;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .btn {
+      display: inline-block;
+      margin: 15px 10px 0;
+      padding: 12px 24px;
+      background: #d32f2f;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    .btn.secondary {
+      background: #333;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      color: #d32f2f;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #1c1c1c;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+    .card h3 {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+    .contact {
+      text-align: center;
+      background: #111;
+      border-radius: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #000;
+      color: #777;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Black Dragon Tattoos</h1>
+  <p>Professional tattoo studio in Heidelberg, Gauteng. From entry-level designs to expert custom tattoo work.</p>
+  <a class="btn" href="https://wa.me/27828601935" target="_blank">WhatsApp Kevin</a>
+  <a class="btn secondary" href="https://wa.me/27843080114" target="_blank">WhatsApp Nicole</a>
+</header>
+
+<section>
+  <h2>What We Do</h2>
+  <p>
+    At <strong>Black Dragon Tattoos</strong>, we specialise in clean, bold, and custom tattoo work. Whether it's your first tattoo or a full custom piece, we guide you through the process professionally and safely.
+  </p>
+</section>
+
+<section>
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Entry-Level Tattoos</h3>
+      <p>Perfect for first-timers. Simple, clean designs with professional guidance.</p>
+      <p><strong>Price Range:</strong><br>From <strong>R500 – R1,200</strong> (depending on size & detail)</p>
+    </div>
+    <div class="card">
+      <h3>Custom Tattoos</h3>
+      <p>Unique designs created specifically for you, based on your ideas and style.</p>
+      <p><strong>Price Range:</strong><br>From <strong>R1,500 – R4,000+</strong></p>
+    </div>
+    <div class="card">
+      <h3>Expert Tattoo Work</h3>
+      <p>Detailed, advanced tattoo pieces for clients looking for high-level artistry.</p>
+      <p><strong>Price Range:</strong><br><strong>R4,000+</strong> (quoted per session)</p>
+    </div>
+  </div>
+  <p style="margin-top:20px;font-size:0.95rem;color:#ccc;">Prices may vary based on size, placement, detail, and session time. Final quotes are confirmed via WhatsApp.</p>
+</section>
+
+<section>
+  <h2>Get a Tattoo Price Estimate</h2>
+  <p>Upload a reference image, choose the size, and get an instant estimated price. Final pricing is confirmed via WhatsApp.</p>
+
+  <div class="card" style="max-width:600px;margin:30px auto;">
+    <form id="estimateForm">
+      <label>Upload Tattoo Reference Image</label><br>
+      <input type="file" id="tattooImage" accept="image/*" required><br><br>
+
+      <label>Approximate Tattoo Size</label><br>
+      <select id="size" required>
+        <option value="">Select size</option>
+        <option value="small">Small (5–8 cm)</option>
+        <option value="medium">Medium (9–15 cm)</option>
+        <option value="large">Large (16–25 cm)</option>
+        <option value="xl">Extra Large (25 cm+)</option>
+      </select><br><br>
+
+      <label>Style</label><br>
+      <select id="style" required>
+        <option value="blackgrey">Black & Grey</option>
+        <option value="colour">Colour</option>
+        <option value="flash">Flash Tattoo</option>
+      </select><br><br>
+
+      <label>Detail Level</label><br>
+      <select id="detail" required>
+        <option value="low">Simple</option>
+        <option value="medium">Moderate</option>
+        <option value="high">High / Detailed</option>
+      </select><br><br>
+
+      <button type="button" class="btn" onclick="calculateEstimate()">Get Estimate</button>
+      <button type="button" class="btn secondary" onclick="sendToWhatsApp()">Send to WhatsApp</button>
+    </form>
+
+    <div id="result" style="margin-top:20px;font-weight:bold;"></div>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Book a Session</h2>
+  <p>We operate in <strong>Heidelberg, Gauteng</strong>.<br />
+     Contact us directly on WhatsApp to discuss designs, pricing, and availability.</p>
+  <p>
+    <strong>Kevin:</strong> 082 860 1935<br />
+    <strong>Nicole:</strong> 084 308 0114
+  </p>
+  <a class="btn" href="https://wa.me/27828601935" target="_blank">Chat on WhatsApp</a>
+</section>
+
+<footer>
+  © 2026 Black Dragon Tattoos | Heidelberg, Gauteng
+</footer>
+
+<script>
+  function calculateEstimate() {
+    const size = document.getElementById('size').value;
+    const detail = document.getElementById('detail').value;
+    const style = document.getElementById('style').value;
+    const imageInput = document.getElementById('tattooImage');
+
+    if (!size || !detail || !style || imageInput.files.length === 0) {
+      document.getElementById('result').innerHTML = 'Please upload an image and select all options.';
+      return;
+    }
+
+    let basePrice = 0;
+
+    switch (size) {
+      case 'small': basePrice = 350; break;
+      case 'medium': basePrice = 800; break;
+      case 'large': basePrice = 1600; break;
+      case 'xl': basePrice = 2500; break;
+    }
+
+    if (detail === 'medium') basePrice += 250;
+    if (detail === 'high') basePrice += 500;
+
+    if (style === 'colour') basePrice += 300;
+
+    if (style === 'flash') {
+      switch (size) {
+        case 'small': basePrice = 300; break;
+        case 'medium': basePrice = 600; break;
+        case 'large': basePrice = 1000; break;
+        case 'xl': basePrice = 1400; break;
+      }
+    }
+
+    window.currentEstimate = {
+      style,
+      size,
+      detail,
+      priceMin: basePrice,
+      priceMax: basePrice + 250
+    };
+
+    document.getElementById('result').innerHTML = `Estimated Price: <span style="color:#d32f2f;">R${window.currentEstimate.priceMin} – R${window.currentEstimate.priceMax}</span><br><small>Budget-friendly estimate. Final price confirmed via WhatsApp.</small>`;
+  }
+
+  function sendToWhatsApp() {
+    if (!window.currentEstimate) {
+      alert('Please calculate an estimate first.');
+      return;
+    }
+
+    const message = `Hi, I would like a tattoo estimate.%0A%0AStyle: ${window.currentEstimate.style}%0ASize: ${window.currentEstimate.size}%0ADetail: ${window.currentEstimate.detail}%0AEstimated Price: R${window.currentEstimate.priceMin} – R${window.currentEstimate.priceMax}%0A%0AI have attached the reference image.`;
+
+    const phone = '27828601935';
+    window.open(`https://wa.me/${phone}?text=${message}`, '_blank');
+  }
+
+    let basePrice = 0;
+
+    switch (size) {
+      case 'small': basePrice = 350; break;
+      case 'medium': basePrice = 800; break;
+      case 'large': basePrice = 1600; break;
+      case 'xl': basePrice = 2500; break;
+    }
+
+    if (detail === 'medium') basePrice += 250;
+    if (detail === 'high') basePrice += 500;
+
+    document.getElementById('result').innerHTML = `Estimated Price: <span style="color:#d32f2f;">R${basePrice} – R${basePrice + 300}</span><br><small>This is a low-cost estimate based on size and detail. Final price confirmed via WhatsApp.</small></small>`;
+  }
+</script>
+</body>
+</html>
